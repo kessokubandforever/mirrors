@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Why a mirror swaps left and right</title>
+<meta name="description" content="A plain look at what a mirror really turns around, with a few things you can test in your own bathroom.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,900;1,9..144,400;1,9..144,600&family=IBM+Plex+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;1,6..72,300;1,6..72,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="grain" aria-hidden="true"></div>
+
+<header class="hero">
+  <div class="hero__inner">
+    <p class="eyebrow">an explainer, mostly tested in a bathroom</p>
+    <div class="wordmark">
+      <h1 class="headline">Why does a mirror swap left and right and never up and down</h1>
+      <div class="headline headline--ghost" aria-hidden="true">Why does a mirror swap left and right and never up and down</div>
+    </div>
+    <p class="lead">I sat on the cold tiles and stared at a toothpaste tube for a long time. The letters came back facing the wrong way. The door behind me did not. Nothing in the room looked broken except the words, so I decided the mirror was doing something small and I was calling it something enormous.</p>
+    <div class="byline">
+      <span>written in plain words</span>
+      <span class="dot" aria-hidden="true"></span>
+      <span>built by Mayukhjit Chakraborty</span>
+    </div>
+  </div>
+</header>
+
+<main>
+
+<section class="section section--answer" id="answer">
+  <div class="prose">
+    <p class="eyebrow">the short answer, since you came for it</p>
+    <h2>The glass turns one direction and it is not the two you are thinking of</h2>
+    <p class="big">A mirror does not swap left and right. It does not swap up and down either. It swaps near and far. Whatever sits closest to the glass comes back furthest away, and whatever sits furthest comes back closest. That is the only turn it makes.</p>
+    <p>Near and far is the one direction with no side to it. Nobody taught us a word for it in the same way we got left and right from our own body, so it slips past us completely. Left and right got names early because we point with them and bump into things with them.</p>
+    <p>Up and down is the easy one to rule out. My feet in the glass stand on the same tiles as my real feet. My reflection is not hanging off the ceiling with its shoes on the light fitting. So the glass did not tip me over, and nobody ever suspected it of that.</p>
+    <p>The strange part is left and right. That one feels so certain that we build a whole idea out of it, and the idea is wrong in a way that is more fun than the truth.</p>
+  </div>
+
+  <figure class="diagram">
+    <svg viewBox="0 0 720 360" role="img" aria-label="A top down drawing of a person facing a mirror. The arrow out of the nose bounces back the way it came.">
+      <defs>
+        <linearGradient id="glassGrad" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stop-color="#d8e6ea" stop-opacity="0.9"/>
+          <stop offset="0.5" stop-color="#bcd3da" stop-opacity="0.5"/>
+          <stop offset="1" stop-color="#d8e6ea" stop-opacity="0.9"/>
+        </linearGradient>
+        <marker id="arrowInk" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+          <path d="M0,0 L10,5 L0,10 z" fill="currentColor"/>
+        </marker>
+      </defs>
+
+      <g class="ink">
+        <line x1="360" y1="40" x2="360" y2="330" stroke="url(#glassGrad)" stroke-width="14"/>
+        <line x1="360" y1="40" x2="360" y2="330" stroke="#191712" stroke-width="1.2" stroke-dasharray="3 7" opacity="0.55"/>
+
+        <g transform="translate(180,200)">
+          <circle cx="0" cy="0" r="34" fill="none" stroke="#191712" stroke-width="2.4"/>
+          <path d="M34,0 l16,-6 l0,12 z" fill="#bf3b25" stroke="none"/>
+          <line x1="-6" y1="-34" x2="-14" y2="-48" stroke="#191712" stroke-width="2.4"/>
+          <text x="0" y="62" text-anchor="middle" class="fig-label">you, from above</text>
+        </g>
+
+        <g class="ink-red">
+          <line x1="196" y1="200" x2="340" y2="200" stroke="#bf3b25" stroke-width="2.2" marker-end="url(#arrowInk)"/>
+          <text x="250" y="188" text-anchor="middle" class="fig-label red">out of my nose</text>
+        </g>
+
+        <g transform="translate(540,200)">
+          <circle cx="0" cy="0" r="34" fill="none" stroke="#191712" stroke-width="2.4" opacity="0.75"/>
+          <path d="M-34,0 l-16,-6 l0,12 z" fill="#28527a" stroke="none"/>
+          <text x="0" y="62" text-anchor="middle" class="fig-label">the same nose, coming back</text>
+        </g>
+
+        <g class="ink-blue">
+          <line x1="524" y1="200" x2="380" y2="200" stroke="#28527a" stroke-width="2.2" marker-end="url(#arrowInk)"/>
+          <text x="455" y="188" text-anchor="middle" class="fig-label blue">straight into my face</text>
+        </g>
+      </g>
+    </svg>
+    <figcaption class="figcap"><span class="fig-num">one</span> the arrow that comes out of my nose is the same arrow that comes back, turned around by the glass and nothing else. This is the whole rule, seen from above.</figcaption>
+  </figure>
+</section>
+
+<section class="section section--hands" id="hands">
+  <div class="prose prose--narrow">
+    <p class="eyebrow">the bit everyone skips</p>
+    <h2>There is a person in there, and that person is facing you</h2>
+    <p>When I lift my right hand, the reflection lifts the hand on my right side too. Watch for that next time. People say the mirror swapped the hands, but on the glass nothing moved sides at all.</p>
+    <p>The catch is that the person in there has my face and is looking straight at me. For somebody facing me, the arm on my right side is their left arm. So a right hand comes back wearing a left hand name, and I call the glass a liar.</p>
+  </div>
+
+  <div class="probe probe--hands">
+    <span class="tape tape--tl" aria-hidden="true"></span>
+    <span class="tape tape--br" aria-hidden="true"></span>
+    <div class="hands-stage" id="hands-stage">
+      <svg viewBox="0 96 720 356" role="img" aria-label="Two simple figures face each other with a mirror line between them.">
+        <defs>
+          <linearGradient id="paneGrad" x1="0" y1="0" x2="1" y2="0">
+            <stop offset="0" stop-color="#cfe0e4" stop-opacity="0.55"/>
+            <stop offset="0.5" stop-color="#eef4f4" stop-opacity="0.9"/>
+            <stop offset="1" stop-color="#cfe0e4" stop-opacity="0.55"/>
+          </linearGradient>
+        </defs>
+
+        <rect x="344" y="30" width="32" height="400" fill="url(#paneGrad)"/>
+        <line x1="360" y1="30" x2="360" y2="430" stroke="#8aa4aa" stroke-width="1" stroke-dasharray="2 8"/>
+
+        <g class="figure" transform="translate(250,330)">
+          <circle cx="0" cy="-130" r="32" stroke-width="3" fill="none"/>
+          <path d="M30,-136 l16,-6 l0,12 z" class="nose"/>
+          <line x1="0" y1="-98" x2="0" y2="-12" stroke-width="3"/>
+          <line x1="0" y1="-12" x2="-32" y2="56" stroke-width="3"/>
+          <line x1="0" y1="-12" x2="32" y2="56" stroke-width="3"/>
+          <line class="arm arm--left" x1="0" y1="-88" x2="-44" y2="-44" stroke-width="3"/>
+          <g class="arm arm--right">
+            <line class="arm__down" x1="0" y1="-88" x2="44" y2="-44" stroke-width="3.4"/>
+            <polyline class="arm__up" points="0,-88 56,-94 62,-150" stroke-width="3.4"/>
+          </g>
+          <text x="0" y="92" text-anchor="middle" class="fig-label">me</text>
+        </g>
+
+        <g class="figure figure--mirror" transform="translate(470,330) scale(-1,1)">
+          <circle cx="0" cy="-130" r="32" stroke-width="3" fill="none"/>
+          <path d="M30,-136 l16,-6 l0,12 z" class="nose"/>
+          <line x1="0" y1="-98" x2="0" y2="-12" stroke-width="3"/>
+          <line x1="0" y1="-12" x2="-32" y2="56" stroke-width="3"/>
+          <line x1="0" y1="-12" x2="32" y2="56" stroke-width="3"/>
+          <line class="arm arm--left" x1="0" y1="-88" x2="-44" y2="-44" stroke-width="3"/>
+          <g class="arm arm--right">
+            <line class="arm__down" x1="0" y1="-88" x2="44" y2="-44" stroke-width="3.4"/>
+            <polyline class="arm__up" points="0,-88 56,-94 62,-150" stroke-width="3.4"/>
+          </g>
+        </g>
+        <text x="470" y="422" text-anchor="middle" class="fig-label">not me</text>
+      </svg>
+    </div>
+
+    <div class="probe__bar">
+      <button class="btn" id="raise-btn" type="button" aria-pressed="false">lift my right hand</button>
+      <p class="readout" id="hands-note">Both figures are in the same pose. Press the button and watch which arm moves.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section section--brain" id="brain">
+  <div class="prose prose--right">
+    <p class="eyebrow">my head does the damage</p>
+    <h2>My brain spins the picture, not the glass</h2>
+    <p>To turn a picture of a person back into a person, there are two half turns I could make. I could spin it half a turn around the up axis, which is what you do to a friend to show them the door behind them. Or I could spin it half a turn around a sideways axis, which leaves the head where the shoes were.</p>
+    <p>Only one of those gives me a person still standing. So my brain always picks the spin around the up axis, and that is the exact spin that trades left for right. It happens before I notice it, which is why it feels like something the glass did to me.</p>
+    <p>A mirror image is not a rotated me. It is a real arrangement of light with the depth turned around. I am the one adding the spin.</p>
+  </div>
+
+  <div class="spin-card">
+    <span class="tape tape--tr" aria-hidden="true"></span>
+    <div class="spin-stage">
+      <svg id="spin-svg" viewBox="0 0 260 260" aria-hidden="true">
+        <g id="spinner" transform="translate(130,130)">
+          <g class="mini-figure">
+            <circle cx="0" cy="-72" r="20" stroke-width="2.4" fill="none"/>
+            <path d="M18,-76 l10,-4 l0,8 z" class="nose"/>
+            <line x1="0" y1="-52" x2="0" y2="-2" stroke-width="2.4"/>
+            <line class="arm--r" x1="0" y1="-44" x2="30" y2="-14" stroke-width="3"/>
+            <line x1="0" y1="-44" x2="-26" y2="-18" stroke-width="2.4"/>
+            <line x1="0" y1="-2" x2="-20" y2="44" stroke-width="2.4"/>
+            <line x1="0" y1="-2" x2="20" y2="44" stroke-width="2.4"/>
+          </g>
+        </g>
+        <line id="axis-line" x1="130" y1="14" x2="130" y2="246" stroke-dasharray="4 6"/>
+      </svg>
+    </div>
+    <div class="probe__bar probe__bar--tight">
+      <button class="btn btn--ghost" id="spin-up" type="button">spin around the up axis</button>
+      <button class="btn btn--ghost" id="spin-side" type="button">spin around a sideways axis</button>
+    </div>
+    <p class="readout" id="spin-note">The first spin keeps the feet on the floor. The second one does not, and no mirror ever did that to anybody.</p>
+  </div>
+</section>
+
+<section class="section section--strip">
+  <div class="strip">
+    <p class="strip__text">Something I read said the whole thing happens because my eyes sit side by side instead of one above the other.</p>
+    <p class="strip__note">I closed one eye and nothing changed. I took a photo in the mirror with one camera lens and the photo was backwards in exactly the same way. So it is not the eyes. It is the naming.</p>
+  </div>
+</section>
+
+<section class="section section--words" id="words">
+  <div class="prose prose--narrow">
+    <p class="eyebrow">the writing on the toothpaste</p>
+    <h2>The letters flip and the room does not</h2>
+    <p>A letter is a small shape you read from one side. When the glass turns near and far around, the shape comes back with its front on the other side, and every letter comes out the wrong way round. The tops stay on top the whole time. That is why a word is unreadable and the shower curtain behind me is perfectly fine.</p>
+    <p>Nothing special about glass is needed for this. Write on a window with a marker and go outside. The word is backwards from out there and you did not use a mirror once.</p>
+  </div>
+
+  <div class="probe probe--word">
+    <span class="tape tape--tl" aria-hidden="true"></span>
+    <label class="field">
+      <span class="field__label">type something and look at it in the glass</span>
+      <input id="word" type="text" value="bathroom" maxlength="24" autocomplete="off" spellcheck="false">
+    </label>
+
+    <div class="wordcard" id="wordcard" data-mode="mirror">
+      <div class="wordcard__pane">
+        <span class="wordcard__text" id="word-out">bathroom</span>
+      </div>
+      <div class="wordcard__scale" aria-hidden="true">
+        <span></span>
+      </div>
+      <div class="wordcard__seam" aria-hidden="true"></div>
+    </div>
+
+    <div class="probe__bar">
+      <div class="segmented" role="group" aria-label="choose what the mirror does">
+        <button class="chip" type="button" data-mode="mirror" aria-pressed="true">what really happens</button>
+        <button class="chip" type="button" data-mode="both" aria-pressed="false">if it also turned up and down</button>
+      </div>
+      <p class="readout" id="word-note">The top of every letter stays on top. That is the part nobody argues about.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section section--tilt" id="tilt">
+  <div class="prose prose--right">
+    <p class="eyebrow">try it with a swinging mirror</p>
+    <h2>The rule never changes, only the direction of the glass</h2>
+    <p>Swivel the mirror the way a door swings and watch the nose arrow. The arrow always comes back the way it went in, whatever angle the glass sits at. It is turned around by the one direction that points out of the glass, and that direction is wherever the glass happens to be aiming.</p>
+    <p>This is also the answer to the friend who says the mirror on a wardrobe door behaves differently. It does not. The glass is at a new angle, so the turn happens along a new line, and my face comes back from a direction I did not expect. My brain hates that. My brain likes the bathroom.</p>
+  </div>
+
+  <div class="probe probe--tilt">
+    <div class="tilt-stage">
+      <svg id="tilt-svg" viewBox="0 0 660 500" role="img" aria-label="A top down view of a person and a mirror that can swing. The reflection follows the mirror.">
+        <defs>
+          <linearGradient id="paneGrad2" x1="0" y1="0" x2="1" y2="0">
+            <stop offset="0" stop-color="#cfe0e4" stop-opacity="0.35"/>
+            <stop offset="0.5" stop-color="#f2f7f7" stop-opacity="0.9"/>
+            <stop offset="1" stop-color="#cfe0e4" stop-opacity="0.35"/>
+          </linearGradient>
+          <marker id="arrow2" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+            <path d="M0,0 L10,5 L0,10 z" fill="currentColor"/>
+          </marker>
+        </defs>
+
+        <circle cx="350" cy="250" r="8" fill="none" stroke="#7d979d" stroke-width="1.2" stroke-dasharray="2 3"/>
+
+        <line id="glass-pane" x1="350" y1="10" x2="350" y2="490" stroke="#d5e4e6" stroke-width="18"/>
+        <line id="glass-line" x1="350" y1="10" x2="350" y2="490" stroke="#7d979d" stroke-width="1.4" stroke-dasharray="3 7"/>
+
+        <line id="walk-line" x1="170" y1="250" x2="530" y2="250" stroke="#bf3b25" stroke-width="1.2" stroke-dasharray="2 8" opacity="0.7"/>
+
+        <g id="me-figure" transform="translate(170,250)">
+          <circle cx="0" cy="0" r="32" fill="none" stroke-width="2.6" class="me-ink"/>
+          <path d="M30,0 l18,-8 l0,16 z" fill="#bf3b25"/>
+          <path d="M-8,-31 q-14,-12 -3,-24" fill="none" stroke-width="2.4" class="me-ink"/>
+        </g>
+        <text id="me-label" x="170" y="320" text-anchor="middle" class="fig-label">me</text>
+
+        <g id="ghost">
+          <g transform="translate(170,250)">
+            <circle cx="0" cy="0" r="32" fill="none" stroke-width="2.2" class="ghost-ink"/>
+            <path d="M30,0 l18,-8 l0,16 z" class="ghost-fill"/>
+            <path d="M-8,-31 q-14,-12 -3,-24" fill="none" stroke-width="2" class="ghost-ink"/>
+          </g>
+        </g>
+        <text id="ghost-label" x="530" y="318" text-anchor="middle" class="fig-label ghost-label">the reflection</text>
+
+        <g id="nose-arrow" class="ink-red">
+          <line x1="500" y1="250" x2="425" y2="250" stroke="#bf3b25" stroke-width="2" marker-end="url(#arrow2)"/>
+        </g>
+      </svg>
+    </div>
+
+    <div class="probe__bar">
+      <label class="slider">
+        <span class="field__label">swing the glass</span>
+        <input id="glass-angle" type="range" min="45" max="135" value="90" step="1">
+      </label>
+      <p class="readout" id="tilt-note">The glass is square to my face. The reflection sits straight ahead.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section section--corner" id="corner">
+  <div class="prose prose--narrow">
+    <p class="eyebrow">a mirror with a friend</p>
+    <h2>Put two mirrors in a corner and the swapping stops</h2>
+    <p>Two mirrors that meet at a square corner are a strange little machine. The light bounces off one and then off the other, and the second bounce undoes the backwards part of the first one. What comes back is a proper picture of me with the right way round, only seen from behind.</p>
+    <p>That is why the mirrors above a fitting room let you read the label on the back of the jacket. The label is not backwards. Nothing is backwards. The shop gets to show you your back and you still get to read the price.</p>
+  </div>
+
+  <figure class="diagram diagram--corner">
+    <svg viewBox="0 0 520 400" role="img" aria-label="A top down corner of two mirrors with a light ray bouncing twice and leaving parallel to the way it came.">
+      <g class="ink">
+        <line x1="100" y1="70" x2="400" y2="70" stroke-width="6" stroke="#8fa9ae"/>
+        <line x1="400" y1="70" x2="400" y2="330" stroke-width="6" stroke="#8fa9ae"/>
+        <line x1="394" y1="70" x2="394" y2="330" stroke-width="1" stroke="#b9cbcf"/>
+        <line x1="106" y1="76" x2="400" y2="76" stroke-width="1" stroke="#b9cbcf"/>
+
+        <path d="M40,330 L400,148" stroke="#bf3b25" stroke-width="2" fill="none" marker-end="url(#arrow2)"/>
+        <path d="M400,148 L246,70" stroke="#bf3b25" stroke-width="2" fill="none" marker-end="url(#arrow2)"/>
+        <path d="M246,70 L40,174" stroke="#bf3b25" stroke-width="2" fill="none" marker-end="url(#arrow2)"/>
+
+        <circle cx="400" cy="148" r="4" fill="#bf3b25"/>
+        <circle cx="246" cy="70" r="4" fill="#bf3b25"/>
+
+        <text x="42" y="356" class="fig-label red" text-anchor="start">light in</text>
+        <text x="42" y="194" class="fig-label red" text-anchor="start">light out, same slope</text>
+        <text x="112" y="56" class="fig-label" text-anchor="start">mirror</text>
+        <text x="412" y="344" class="fig-label" text-anchor="start">mirror</text>
+      </g>
+    </svg>
+    <figcaption class="figcap"><span class="fig-num">two</span> the ray comes in, bounces twice and leaves on a line parallel to the one it arrived on. The two bounces together undo the backwards part, which is why a corner gives a picture that is the right way round.</figcaption>
+  </figure>
+</section>
+
+<section class="section section--try" id="try">
+  <p class="eyebrow">things to do before you believe me</p>
+  <h2 class="try__head">Four small tests, all of them cheap</h2>
+
+  <div class="try-grid">
+    <article class="note">
+      <span class="tape tape--tl" aria-hidden="true"></span>
+      <p>Hold a page of writing up to the mirror. Now hold the back of the same page up to a lamp and read it from behind. Both are backwards in the same way. The mirror did not do that. Paper has a front.</p>
+    </article>
+    <article class="note">
+      <span class="tape tape--tr" aria-hidden="true"></span>
+      <p>Get a clear sheet of plastic and write on it. Now look at the writing from the other side. Backwards, with no mirror in the room. This is the same trick the bathroom is doing.</p>
+    </article>
+    <article class="note">
+      <span class="tape tape--bl" aria-hidden="true"></span>
+      <p>Write your name on the glass with a marker and step to the side. The name slides across the mirror but never turns around, because it is stuck to the glass and is not a reflection at all.</p>
+    </article>
+    <article class="note">
+      <span class="tape tape--br" aria-hidden="true"></span>
+      <p>Lay a small mirror flat on a table and stand a toy soldier on it. He gets a twin standing on nothing below. Crouch down and look at the glass edge on. The twin is just him again, folded at the surface.</p>
+    </article>
+  </div>
+</section>
+
+<section class="section section--end" id="end">
+  <div class="prose prose--narrow">
+    <p class="eyebrow">last thing</p>
+    <h2>I still do the spin before I remember</h2>
+    <p>Every time, my head turns the reflection round with the up axis and hands me a swapped person. The glass is flat and honest and sits there doing one small thing in one direction. My head is the one telling stories about it.</p>
+    <p>If you keep one idea from all this, keep the near and far one. A mirror never touched your left side. It turned the direction you were facing, and your brain quietly covered for it, and the toothpaste took the blame.</p>
+  </div>
+
+  <div class="mirror-sign">
+    <p class="mirror-sign__big">a mirror is a window with a wall behind it</p>
+    <p class="mirror-sign__small">thanks for reading all of it</p>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer">
+  <span>page made by hand, tested on a real bathroom mirror</span>
+  <span class="footer__sep" aria-hidden="true">/</span>
+  <span>Mayukhjit Chakraborty</span>
+</footer>
+
+<script src="main.js"></script>
+</body>
+</html>
